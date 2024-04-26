@@ -55,7 +55,7 @@ It also grants access to:
 
 ### Dashboard View
 
-When you view the record of a data point individually, you get a dashboard view full of that records content. Like the table view, no matter which data point the record you're viewing is from, the dashboard view always works very similarly. Dashboard views are split up into major sections of the records content, especially if one of those sections involve a relationship with a record from another data point, like when locations are associated with a project or users are part of the crew of a project, etc.
+When you view a record of a data point individually, you get a dashboard view full of that records content. Like the table view, no matter which data point the record you're viewing is from, the dashboard view always works very similarly. Dashboard views are split up into major sections of the records content, especially if one of those sections involve a relationship with a record from another data point, like when locations are associated with a project or users are part of the crew of a project, etc.
 
 Some of these sections will have a button at the top right that perform some action on the record. The icon in this button denotes the type of action being performed.
 - A pencil is for directly editing the data point you are viewing.
