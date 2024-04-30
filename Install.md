@@ -33,6 +33,7 @@ Once you have the project folder, navigate into it and create a file called `.en
     POSTGRES_DB="<db_name>"
     POSTGRES_USER="<db_user>"
     POSTGRES_PASSWORD="<db_pass>"
+    POSTGRES_PORT="<db_port>"
 
     # auth
     AUTH_SECRET="<secret>"
@@ -41,6 +42,7 @@ Once you have the project folder, navigate into it and create a file called `.en
     # web
     NEXTJS_DATABASE_URL="postgresql://<db_user>:<db_pass>@filmatrix-db:5432/<db_name>"
     NEXTJS_ADMIN_PASSWORD="<admin_pass>"
+    NEXTJS_PORT="<web_port>"
 
     # nginx
     NGINX_HOSTNAME="<hostname>"
@@ -48,8 +50,10 @@ Once you have the project folder, navigate into it and create a file called `.en
  - Replace both instances of `<db_user>` with the username of the user in the database. This can be anything. If you don't know what do set it to, set them to `filmatrix`.
  - Replace both instances of `<db_pass>` with the password of the user in the database. This should be a secure password.
  - Replace both instances of `<db_name>` with the name of the database. This can be anything. If you don't know what do set it to, set them to `filmatrix`.
+ - Replace the instance of `<db_port>` with the port the database will use on the host machine. The default is `5432`, which will work if there are no other instances of PostgreSQL or any process using port 5432 running on your machine. Any number from `1024` to `65535` is valid.
  - Replace the instance of `<secret>` with a secure password, something different that what was set for `<db_pass>`.
  - Replace the instance of `<admin_pass>` with the password that will be used to log into the root account of Filmatrix. This should be a secure password, different that what was set for `<db_pass>` or `<secret>`.
+ - Replace the instance of `<web_port>` with the port the web server will use on the host machine. The default is `3000`, which will work if there are no other instances of NextJS or any process using port 3000 running on your machine. Any number from `1024` to `65535` is valid. Cannot be the same as `<db_port>`.
  - Replace `<hostname>` with the domain name of the website that will host this server.
 
 ## Building and running the app
@@ -81,4 +85,3 @@ to stop the process, and
     docker restart <id>
 
 to restart the process.
-
