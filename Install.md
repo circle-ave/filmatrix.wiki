@@ -49,7 +49,7 @@ Once you have the project folder, navigate into it and create a file called `.en
  - Replace both instances of `<db_pass>` with the password of the user in the database. This should be a secure password.
  - Replace both instances of `<db_name>` with the name of the database. This can be anything. If you don't know what do set it to, set them to `filmatrix`.
  - Replace the instance of `<secret>` with a secure password, something different that what was set for `<db_pass>`.
- - Replace the instance of `<admin_pass>` with the password that will be used to log into the admin account of Filmatrix. This should be a secure password, different that what was set for `<db_pass>` or `<secret>`.
+ - Replace the instance of `<admin_pass>` with the password that will be used to log into the root account of Filmatrix. This should be a secure password, different that what was set for `<db_pass>` or `<secret>`.
  - Replace `<hostname>` with the domain name of the website that will host this server.
 
 ## Building and running the app
