@@ -40,7 +40,7 @@ Once you have the project folder, navigate into it and create a file called `.en
     AUTH_TRUST_HOST="localhost"
 
     # web
-    NEXTJS_DATABASE_URL="postgresql://<db_user>:<db_pass>@filmatrix-db:5432/<db_name>"
+    NEXTJS_DATABASE_URL="postgresql://<db_user>:<db_pass>@db:5432/<db_name>"
     NEXTJS_ADMIN_PASSWORD="<admin_pass>"
     NEXTJS_PORT="<web_port>"
 
